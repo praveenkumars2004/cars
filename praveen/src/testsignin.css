@@ -1,0 +1,73 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.signin-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.6);
+  border-radius: 8px;
+  color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.7);
+}
+
+.signin-container label,
+.signin-container h2,
+.signin-container p {
+  color: white;
+}
+
+.signin-container input {
+  width: 80%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 4px;
+  border: none;
+}
+
+.signin-container button {
+  margin-top: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.signin-container button:hover {
+  background-color: #0056b3;
+}
+
+.message {
+  margin-top: 20px;
+  color: #ffdddd;
+}
+
+.button-row {
+  display: flex;
+  justify-content: left; /* center horizontally */
+  gap: 15px; /* space between buttons */
+  margin-top: 20px;
+}
+
+.button-row button {
+  flex: 1;            /* make all buttons equal width */
+  max-width: 120px;   /* optional max width */
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.button-row button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,53 @@
+.onepiece-container {
+  text-align: center;
+  background-color: rgb(236, 158, 63);
+  color: rgb(239, 24, 24);
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+}
+
+.heading {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.first-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.image {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.second-image {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%; 
+  transition: border-radius 0.3s ease-in-out;
+}
+
+
+
+
+.second-image:hover {
+  border-radius: 20%; 
+}
+
+
+
+.dialogue-box {
+  color: rgb(242, 240, 240);
+  padding: 10px 20px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: larger;
+  color: rgb(241, 7, 7);
+}
